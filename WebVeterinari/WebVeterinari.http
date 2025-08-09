@@ -1,0 +1,6 @@
+@WebVeterinari_HostAddress = http://localhost:5056
+
+GET {{WebVeterinari_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

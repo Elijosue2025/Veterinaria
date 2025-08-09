@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.ServiceModel.Primitives" Version="8.1.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Veterinaria.Dominio.Modelo\Veterinaria.Dominio.Modelo.csproj" />
+    <ProjectReference Include="..\Veterinaria.Dominio.Servicio\Veterinaria.Dominio.Servicio.csproj" />
+    <ProjectReference Include="..\Veterinaria.Infraestructura.AccesoDatos\Veterinaria.Infraestructura.AccesoDatos.csproj" />
+  </ItemGroup>
+
+</Project>
